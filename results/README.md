@@ -4,4 +4,4 @@ The results archives include trained model parameters, training and validation h
 
 The saved model parameters is used for further scalar conservation analysis
 
-Some archives have been renamed from the original .zip generated from the notebooks for convenience. Update the corresponding paths in the notebooks before loading the results.
+Some archives have been renamed from the original .zip generated from the notebooks for convenience. Update the corresponding paths in the notebooks before loading the results. (if using them for the scalar conservation analysis like we did in the section 19 in notebook 2 and section 18 in notebook3

@@ -37,11 +37,33 @@ Implementation and comparison of standard and
 FiLM-conditioned FNOs using the numerical reference
 solutions.
 
-## Execution Order
+## Execution Order and Data Dependencies
 
-1. Numerical Solver
-2. Physics-Informed Neural Networks
-3. Fourier Neural Operators
+### 1. Numerical Solver
 
-The generated numerical data and experimental results
-are available in their respective folders.
+Generates numerical reference solutions for 84 parameter combinations.
+The generated dataset is available in the `data/` folder and is used
+by both the PINN and FNO notebooks.
+
+### 2. Physics-Informed Neural Networks (PINNs)
+
+Trains parametric PINNs using governing equations, boundary conditions,
+and collocation points. The numerical reference solutions available
+in the `data/` folder are used for evaluation and comparison of the
+predicted fields.
+
+The saved PINN experimental results and evaluation metrics are
+available in the `results/` folder.
+
+### 3. Fourier Neural Operators (FNOs)
+
+The numerical reference solutions available in the `data/` folder
+are used for supervised training and evaluation of standard and
+FiLM-conditioned FNOs.
+
+The saved FNO experimental results and evaluation metrics are
+available in the `results/` folder.
+
+The provided numerical dataset and saved experimental results can
+be used to review the findings without repeating the numerical
+simulations and model training.

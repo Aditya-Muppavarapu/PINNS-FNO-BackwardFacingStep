@@ -12,8 +12,9 @@ This study investigates physics-informed neural networks (PINNs) and Fourier neu
 <p align="center">
   <img src="data/sample_Re150_coarse.png" width="65%">
 </p>
-*Sample finite-volume numerical solutions of velocity, pressure and temperature at Re = 150, Pr = 7 and y_c/h = 1.5 on the coarse grid (96 × 16).*
-
+<p align="center">
+  <em>Sample finite-volume numerical solutions at Re = 150, Pr = 7 and y_c/h = 1.5 on the coarse grid (96 × 16).</em>
+</p>
 
 ## Repository Structure
 

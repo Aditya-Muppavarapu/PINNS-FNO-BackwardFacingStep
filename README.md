@@ -2,7 +2,7 @@
 
 **ENM 5310 – Data Driven Modeling: Methods and Simulation**  
 
-** Aditya Muppavarapu
+Aditya Muppavarapu
 
 ## Abstract
 

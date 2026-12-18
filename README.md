@@ -1,8 +1,8 @@
 # Physics-Informed Neural Networks and Fourier Neural Operators for Backward-Facing Step Flow
 
 **ENM 5310 – Data Driven Modeling: Methods and Simulation**  
-University of Pennsylvania | Fall 2026  
-**Author:** Aditya Muppavarapu
+
+** Aditya Muppavarapu
 
 ## Abstract
 
